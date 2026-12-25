@@ -1,0 +1,13 @@
+Galerkin illustration (sine basis, N modes; low eigenvalues converge, high ones do not)
+symplectic eigenvalues of the full-cone focusing Q_1  (hbar = kappa = 1)
+  N=  20: nu_1..4 = [ 2.8015  6.016   9.235  12.4783]   truncated zero-point =    133.907
+  N=  40: nu_1..4 = [ 2.801   6.0115  9.2163 12.4168]   truncated zero-point =    502.224
+  N=  80: nu_1..4 = [ 2.8009  6.011   9.2144 12.412 ]   truncated zero-point =   1920.106
+  N= 160: nu_1..4 = [ 2.8009  6.0109  9.2142 12.4114]   truncated zero-point =   7457.760
+
+Proposition 3: pair-creation coefficient K_11 of Q_v in the vacuum of Q_1
+(<Omega|:Q_v:|Omega> = 0, so K_11 != 0 forces negative expectation values of :Q_v:)
+  N=  40: v=0.3: |K_11| = 0.10276   v=0.55: |K_11| = 0.00352   v=0.8: |K_11| = 0.32243   v=1.0: |K_11| = 0.00000
+  N=  80: v=0.3: |K_11| = 0.10277   v=0.55: |K_11| = 0.00352   v=0.8: |K_11| = 0.32243   v=1.0: |K_11| = 0.00000
+  N= 160: v=0.3: |K_11| = 0.10277   v=0.55: |K_11| = 0.00352   v=0.8: |K_11| = 0.32242   v=1.0: |K_11| = 0.00000
+  N= 240: v=0.3: |K_11| = 0.10277   v=0.55: |K_11| = 0.00352   v=0.8: |K_11| = 0.32242   v=1.0: |K_11| = 0.00000

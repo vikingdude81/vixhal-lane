@@ -24,13 +24,11 @@ within its declared model; its force against the target paper's full claim is an
 decidable question that our battery (docs/PREREG_...) attacks.
 
 ## Map to our lanes
-- The obstruction's structure = our bearer/record thesis: a record (the clock, built from
-  products of bearer-field operators) cannot be separated from the bearer's zero-point
-  floor; normal-ordering the floor away breaks the positivity the record needed
-  (their Prop 3). Same shape as E2 VOID (stateless bearer ⇒ provenance collapses) and the
-  FTTF presence-tax framing.
-- `hepp-martin-conflict` is a finite combinatorial object — candidate for our fleet
-  replication muscle (cross-host byte-identical re-compute of Hepp bounds / Martin sequences).
+Connects to our standing work on record/bearer structure in physical theories (a record
+built from products of fluctuating bearer-field operators cannot be separated from the
+bearer's zero-point floor). Detailed mapping kept in private lab notes.
+`hepp-martin-conflict` is a finite combinatorial object — candidate for our fleet
+replication muscle (cross-host byte-identical re-compute).
 
 ## Status
 - [x] Artifacts frozen, Zenodo md5 verified, citations checked against v1+v5 of the target paper
@@ -40,4 +38,8 @@ decidable question that our battery (docs/PREREG_...) attacks.
 - [x] B-A0 replication: hepp-martin `verify.py` on X99 = byte-identical to published output
   except 12 long-double float lines (docs/REPRO_hepp-martin_2026-12-24.md)
 - [x] Watch cron: zenodo-baraiya-watch 189146c6e2b1 (Mon 09:00, no_agent; docs/cron_registry.md)
-- [ ] Public timestamp push (awaiting user greenlight)
+- [x] B-A2 fluctuating-corner extension: PASS — divergence prefactor scales exactly
+  linearly in bracket factor (ratio 1.000000, λ∈[0.05,100]); Jensen corollary closes
+  the corner loophole for finite-corner-charge states (docs/NOTE_fluctuating_corner_2026-12-24.md)
+- [x] Public timestamp push: github.com/vikingdude81/vixhal-lane (2026-12-24)
+- [ ] B-A1 (Wick-ordered rescue attempt) — gated on fresh-context review of the PREREG

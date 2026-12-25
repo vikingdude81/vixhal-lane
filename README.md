@@ -37,5 +37,7 @@ decidable question that our battery (docs/PREREG_...) attacks.
 - [x] Numerics re-derived independently (probes/rederive_constants.py) — all exact
 - [x] Audit doc: docs/AUDIT_null-clock_2026-12-24.md
 - [x] Battery frozen: docs/PREREG_vixhal_battery_2026-12-24.md (awaiting fresh-context review lane per standing gate)
+- [x] B-A0 replication: hepp-martin `verify.py` on X99 = byte-identical to published output
+  except 12 long-double float lines (docs/REPRO_hepp-martin_2026-12-24.md)
 - [x] Watch cron: zenodo-baraiya-watch 189146c6e2b1 (Mon 09:00, no_agent; docs/cron_registry.md)
 - [ ] Public timestamp push (awaiting user greenlight)

@@ -1,0 +1,12 @@
+N=    8     2.3s  cond(Om)=7.03e+00  |D_N(1)|=6.395e-14 ctl=PASS
+N=   16     2.3s  cond(Om)=1.50e+01  |D_N(1)|=1.279e-13 ctl=PASS
+N=   32     2.5s  cond(Om)=3.10e+01  |D_N(1)|=4.547e-13 ctl=PASS
+N=   64     3.7s  cond(Om)=6.30e+01  |D_N(1)|=2.728e-12 ctl=PASS
+N=  128    11.0s  cond(Om)=1.27e+02  |D_N(1)|=2.910e-11 ctl=PASS
+N=  256    29.3s  cond(Om)=2.55e+02  |D_N(1)|=5.457e-11 ctl=PASS
+N=  512    80.3s  cond(Om)=5.11e+02  |D_N(1)|=2.183e-10 ctl=PASS
+N= 1024   247.9s  cond(Om)=1.02e+03  |D_N(1)|=1.397e-09 ctl=PASS
+N= 2048   960.5s  cond(Om)=2.05e+03  |D_N(1)|=7.451e-09 ctl=PASS
+
+VERDICTS: {"0.3": "DIVERGENCE-COMPATIBLE", "0.55": "DIVERGENCE-COMPATIBLE", "0.8": "DIVERGENCE-COMPATIBLE"}
+wrote probes/ba1_out_primary_2026-12-25.json
